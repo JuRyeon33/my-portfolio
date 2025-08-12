@@ -9,7 +9,7 @@ import "./index.css";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Theme
-      accentColor="blue"
+      accentColor="purple"
       grayColor="slate"
       radius="medium"
       scaling="100%"
